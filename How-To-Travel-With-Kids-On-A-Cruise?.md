@@ -1,10 +1,10 @@
-Cruises today are gearing more toward families, offering an array of activities, accommodations and services to appeal to parents. With our top tips for traveling with toddlers on a cruise, you maximize your vacation when taking a cruise with your kids. The first tip is to check for the minimum age requirement for **[traveling with kids](https://www.2idiotstravel.com/category/travel-advice/traveling-with-kids/)**. Most start with a minimum age of 6 months, so before you plan a cruise vacation, review each cruise line’s age requirements. From there, pick your destination and you’ll find ships able to make kids happy, especially toddlers and young kids who will be excited by all the offerings on the ship, as well as your excursions on land. 
+Cruises today are gearing more toward families, offering an array of activities, accommodations and services to appeal to parents. With our top tips for traveling with toddlers on a cruise, you maximize your vacation when taking a cruise with your kids. The first tip is to check for the minimum age requirement for **traveling with kids**. Most start with a minimum age of 6 months, so before you plan a cruise vacation, review each cruise line’s age requirements. From there, pick your destination and you’ll find ships able to make kids happy, especially toddlers and young kids who will be excited by all the offerings on the ship, as well as your excursions on land. 
 
 When you spend 9 months traveling around the world, planes, trains and automobiles can get tiresome. Cruises today are gearing more toward families, offering an array of activities, accommodations and services to appeal to parents, which is why decided to take our son on a cruise. We loved it so much we cruised four times during our trip, cruising in chilly weather in Alaska and Scandinavia, managing rough seas in Southeast Asia, and, our favorite, relaxing on the Med while taking in European city excursions.
 
 Still, not everyone will enjoy a cruise. Start by weighing the pros and cons of cruising, and then check for the minimum age requirement for traveling with kids. Most start with a minimum age of 6 months, so before you plan a cruise vacation, review each cruise line’s age requirements. From there, pick your destination and you’ll find ships able to make kids happy, especially toddlers and young kids who will be excited by all the offerings on the ship, as well as your excursions on land.
 
-With our top tips for **[traveling with toddlers](https://www.2idiotstravel.com/category/travel-advice/traveling-with-kids/)** on a cruise, we hope that you can use it to maximize your time on a cruise with your own kids.
+With our top tips for **traveling with toddlers** on a cruise, we hope that you can use it to maximize your time on a cruise with your own kids.
 
 **Packing for your adventure**
 
@@ -53,3 +53,5 @@ Book a Mini-Suite, if possible. Try to book a mini-suite when you can. Cruises a
 Take Walks. After dinner, we would walk around the ship with our son in his stroller, and he would often fall asleep. Once he was out, we could grab a drink or our own slower-paced dinner as he slept in his stroller beside us.
 
 You may think cruising is something for just grandparents, but they really are wonderful for all ages, and a great way to visit multiple places without losing a sense of place by having a comfortable cabin and restaurant staff that greet you whenever you return to the ship, remembering your child’s favorite foods and becoming friends, even if just for a week.
+
+**Source URL:** [https://www.2idiotstravel.com/top-tips-for-traveling-with-toddlers-on-a-cruise/](https://www.2idiotstravel.com/top-tips-for-traveling-with-toddlers-on-a-cruise/)
